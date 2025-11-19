@@ -1,0 +1,1 @@
+QL Trading AI Structure
